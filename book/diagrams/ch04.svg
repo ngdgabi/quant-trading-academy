@@ -1,0 +1,22 @@
+<svg font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" viewBox="0 0 760 235" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="760" height="235" rx="14" fill="#0d1624"/>
+
+              <rect x="14" y="14" width="732" height="207" rx="12" fill="rgba(251,113,133,0.06)" stroke="#fb7185" stroke-width="1.5"/>
+              <text x="380" y="37" text-anchor="middle" fill="#fb7185" font-size="13" font-weight="700">Parabolic SAR — Accelerating Trailing Stop &amp; Trend Reversal</text>
+              <path d="M52,182 Q140,162 215,112 T365,64 Q425,62 455,108 T610,174 L708,154" fill="none" stroke="#e2e8f0" stroke-width="2.4"/>
+              <!-- Uptrend SAR dots below price -->
+              <circle cx="65" cy="198" r="4" fill="#34d399"/><circle cx="110" cy="192" r="4" fill="#34d399"/>
+              <circle cx="155" cy="182" r="4" fill="#34d399"/><circle cx="200" cy="166" r="4" fill="#34d399"/>
+              <circle cx="245" cy="146" r="4" fill="#34d399"/><circle cx="290" cy="123" r="4" fill="#34d399"/>
+              <circle cx="335" cy="100" r="4" fill="#34d399"/><circle cx="380" cy="84" r="4.5" fill="#fbbf24"/>
+              <circle cx="425" cy="78" r="5.5" fill="#fb7185"/>
+              <!-- Flip vertical dashed line -->
+              <line x1="425" y1="54" x2="425" y2="195" stroke="#fbbf24" stroke-dasharray="4,3"/>
+              <text x="425" y="51" text-anchor="middle" fill="#fbbf24" font-size="10.8" font-weight="700">FLIP: SAR ← EP, AF ← 0.02</text>
+              <!-- Downtrend SAR dots above price -->
+              <circle cx="458" cy="64" r="4" fill="#fb7185"/><circle cx="502" cy="74" r="4" fill="#fb7185"/>
+              <circle cx="546" cy="92" r="4" fill="#fb7185"/><circle cx="590" cy="116" r="4" fill="#fb7185"/>
+              <circle cx="634" cy="136" r="4" fill="#fb7185"/><circle cx="678" cy="148" r="4" fill="#fb7185"/>
+              <text x="200" y="206" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700">Uptrend: SAR &lt; Price • AF: 0.02 → 0.20</text>
+              <text x="585" y="206" text-anchor="middle" fill="#fb7185" font-size="11" font-weight="700">Downtrend: SAR &gt; Price • Accelerating Down</text>
+            </svg>

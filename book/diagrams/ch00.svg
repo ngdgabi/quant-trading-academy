@@ -1,0 +1,39 @@
+<svg font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" viewBox="0 0 760 230" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="760" height="230" rx="14" fill="#0d1624"/>
+
+              <defs>
+                <marker id="qarr0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#2dd4bf"/></marker>
+              </defs>
+              <rect x="14" y="24" width="136" height="86" rx="12" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="1.8"/>
+              <text x="82" y="50" text-anchor="middle" fill="#38bdf8" font-size="12.5" font-weight="700">1. Market Data</text>
+              <text x="82" y="70" text-anchor="middle" fill="#e2e8f0" opacity="0.82" font-size="10.8">OHLCV • FX • Options</text>
+              <text x="82" y="88" text-anchor="middle" fill="#e2e8f0" opacity="0.65" font-size="10">Yahoo / Stooq / CME</text>
+
+              <line x1="150" y1="67" x2="180" y2="67" stroke="#2dd4bf" stroke-width="2" marker-end="url(#qarr0)"/>
+
+              <rect x="184" y="24" width="144" height="86" rx="12" fill="rgba(45,212,191,0.12)" stroke="#2dd4bf" stroke-width="1.8"/>
+              <text x="256" y="50" text-anchor="middle" fill="#2dd4bf" font-size="12.5" font-weight="700">2. signal_generation()</text>
+              <text x="256" y="70" text-anchor="middle" fill="#e2e8f0" opacity="0.82" font-size="10.8">Indicators / StatArb</text>
+              <text x="256" y="88" text-anchor="middle" fill="#e2e8f0" opacity="0.65" font-size="10">signals ∈ {+1, 0, -1}</text>
+
+              <line x1="328" y1="67" x2="358" y2="67" stroke="#2dd4bf" stroke-width="2" marker-end="url(#qarr0)"/>
+
+              <rect x="362" y="24" width="144" height="86" rx="12" fill="rgba(251,191,36,0.12)" stroke="#fbbf24" stroke-width="1.8"/>
+              <text x="434" y="50" text-anchor="middle" fill="#fbbf24" font-size="12.5" font-weight="700">3. portfolio()</text>
+              <text x="434" y="70" text-anchor="middle" fill="#e2e8f0" opacity="0.82" font-size="10.8">Positions &amp; Cash</text>
+              <text x="434" y="88" text-anchor="middle" fill="#e2e8f0" opacity="0.65" font-size="10">Vₜ = Cashₜ + Posₜ·Pₜ</text>
+
+              <line x1="506" y1="67" x2="536" y2="67" stroke="#2dd4bf" stroke-width="2" marker-end="url(#qarr0)"/>
+
+              <rect x="540" y="24" width="206" height="86" rx="12" fill="rgba(167,139,250,0.12)" stroke="#a78bfa" stroke-width="1.8"/>
+              <text x="643" y="50" text-anchor="middle" fill="#a78bfa" font-size="12.5" font-weight="700">4. stats() &amp; Audit</text>
+              <text x="643" y="70" text-anchor="middle" fill="#e2e8f0" opacity="0.82" font-size="10.8">Sharpe • Sortino • Omega</text>
+              <text x="643" y="88" text-anchor="middle" fill="#e2e8f0" opacity="0.65" font-size="10">MDD • CAGR • Friction Test</text>
+
+              <rect x="14" y="132" width="732" height="78" rx="12" fill="rgba(251,113,133,0.09)" stroke="#fb7185" stroke-width="1.5" stroke-dasharray="5,4"/>
+              <text x="380" y="156" text-anchor="middle" fill="#fb7185" font-size="12.5" font-weight="700">Real-World Friction &amp; Bias Layer (Omitted in Idealized Backtests)</text>
+              <text x="130" y="182" text-anchor="middle" fill="#e2e8f0" opacity="0.8" font-size="11">Slippage &amp; Bid-Ask Spread</text>
+              <text x="315" y="182" text-anchor="middle" fill="#e2e8f0" opacity="0.8" font-size="11">Commissions &amp; Borrow Fee</text>
+              <text x="505" y="182" text-anchor="middle" fill="#e2e8f0" opacity="0.8" font-size="11">Look-Ahead / Survivorship Bias</text>
+              <text x="670" y="182" text-anchor="middle" fill="#e2e8f0" opacity="0.8" font-size="11">Liquidity Impact</text>
+            </svg>

@@ -1,0 +1,28 @@
+<svg font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" viewBox="0 0 760 235" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="760" height="235" rx="14" fill="#0d1624"/>
+
+              <rect x="14" y="14" width="356" height="207" rx="12" fill="rgba(56,189,248,0.07)" stroke="#38bdf8" stroke-width="1.5"/>
+              <text x="192" y="37" text-anchor="middle" fill="#38bdf8" font-size="12.6" font-weight="700">Bollinger Bands — W-Bottom Pattern</text>
+              <path d="M36,78 Q120,66 190,74 T348,58" fill="none" stroke="#60a5fa" stroke-dasharray="4,3"/>
+              <path d="M36,122 Q120,124 190,126 T348,104" fill="none" stroke="#fbbf24" stroke-width="1.6"/>
+              <path d="M36,166 Q120,182 190,178 T348,150" fill="none" stroke="#60a5fa" stroke-dasharray="4,3"/>
+              <path d="M44,108 L92,188 L156,124 L222,168 L286,98 L342,68" fill="none" stroke="#e2e8f0" stroke-width="2.4"/>
+              <circle cx="92" cy="188" r="5" fill="#fb7185"/><text x="92" y="204" text-anchor="middle" fill="#fb7185" font-size="10">L₁ &lt; Lower</text>
+              <circle cx="156" cy="124" r="4.5" fill="#fbbf24"/><text x="156" y="113" text-anchor="middle" fill="#fbbf24" font-size="10">Mid Peak</text>
+              <circle cx="222" cy="168" r="5" fill="#2dd4bf"/><text x="222" y="196" text-anchor="middle" fill="#2dd4bf" font-size="10">L₂ &gt; Lower</text>
+              <circle cx="286" cy="98" r="5.5" fill="#34d399"/><text x="315" y="96" fill="#34d399" font-size="10.5" font-weight="700">Breakout</text>
+
+              <rect x="390" y="14" width="356" height="207" rx="12" fill="rgba(167,139,250,0.07)" stroke="#a78bfa" stroke-width="1.5"/>
+              <text x="568" y="37" text-anchor="middle" fill="#a78bfa" font-size="12.6" font-weight="700">RSI Oscillator — Head &amp; Shoulders</text>
+              <line x1="414" y1="68" x2="726" y2="68" stroke="#fb7185" stroke-dasharray="4,3"/>
+              <text x="724" y="63" text-anchor="end" fill="#fb7185" font-size="9.5">RSI = 70 (OB)</text>
+              <line x1="414" y1="168" x2="726" y2="168" stroke="#34d399" stroke-dasharray="4,3"/>
+              <text x="724" y="180" text-anchor="end" fill="#34d399" font-size="9.5">RSI = 30 (OS)</text>
+              <line x1="414" y1="128" x2="726" y2="128" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="5,3"/>
+              <text x="420" y="142" fill="#fbbf24" font-size="9.5">Neckline</text>
+              <path d="M422,152 L472,88 L516,128 L566,54 L616,128 L660,92 L718,162" fill="none" stroke="#c084fc" stroke-width="2.4"/>
+              <circle cx="472" cy="88" r="4.5" fill="#38bdf8"/><text x="472" y="79" text-anchor="middle" fill="#38bdf8" font-size="10">L-Shoulder</text>
+              <circle cx="566" cy="54" r="5" fill="#fb7185"/><text x="566" y="48" text-anchor="middle" fill="#fb7185" font-size="10.5" font-weight="700">Head</text>
+              <circle cx="660" cy="92" r="4.5" fill="#38bdf8"/><text x="660" y="83" text-anchor="middle" fill="#38bdf8" font-size="10">R-Shoulder</text>
+              <circle cx="684" cy="128" r="5.5" fill="#fb7185"/><text x="706" y="122" fill="#fb7185" font-size="10" font-weight="700">Short!</text>
+            </svg>

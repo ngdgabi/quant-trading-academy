@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="hu" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quant Trading Academy — 4-Language Interactive Quantitative Trading Textbook</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Menu">☰</button>
+        <div class="brand" id="brandHome" role="button" tabindex="0">
+          <div class="brand-logo">α·σ</div>
+          <div class="brand-text">
+            <span class="brand-title" data-i18n="brandTitle">Quant Trading Academy</span>
+            <span class="brand-sub" data-i18n="brandSub">Backtesting • Technicals • StatArb • Quantamental • Options &amp; VIX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input type="search" id="globalSearch" autocomplete="off" placeholder="Search MACD, Heikin-Ashi, Parabolic SAR, Pair Trading, Oil Money, Monte Carlo, Straddle, VIX..." />
+          <div id="searchResults" class="search-dropdown hidden"></div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button class="lang-btn active" data-lang="hu">HU</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="de">DE</button>
+        </div>
+        <button id="themeToggle" class="icon-btn" title="Dark / Light theme">☀</button>
+        <div class="progress-pill" id="progressPill" title="Course Progress">
+          <span class="progress-dot"></span>
+          <span id="progressText">0%</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-section">
+          <div class="sidebar-heading" data-i18n="navOverview">Áttekintés</div>
+          <button class="nav-item active" data-view="home">
+            <span class="nav-icon">⌂</span>
+            <span class="nav-label" data-i18n="navHome">Kezdőlap &amp; Tanterv</span>
+          </button>
+          <button class="nav-item" data-view="glossary">
+            <span class="nav-icon">Aa</span>
+            <span class="nav-label" data-i18n="navGlossary">Fogalomtár (40)</span>
+            <span class="nav-badge">40</span>
+          </button>
+          <button class="nav-item" data-view="labs">
+            <span class="nav-icon">◈</span>
+            <span class="nav-label" data-i18n="navLabs">Interaktív Laborok (12)</span>
+            <span class="nav-badge">12</span>
+          </button>
+          <button class="nav-item" data-view="theorems">
+            <span class="nav-icon">★</span>
+            <span class="nav-label" data-i18n="navTheorems">Alaptételek, Tévhitek &amp; Úttörők</span>
+          </button>
+          <button class="nav-item" data-view="quiz">
+            <span class="nav-icon">✓</span>
+            <span class="nav-label" data-i18n="navQuiz">Mester Kvíz (24)</span>
+            <span class="nav-badge" id="quizScoreBadge">0/24</span>
+          </button>
+          <button class="nav-item" data-view="markdown">
+            <span class="nav-icon">MD</span>
+            <span class="nav-label" data-i18n="navMarkdown">Markdown Tankönyv (4 nyelv)</span>
+            <span class="nav-badge">4×12</span>
+          </button>
+        </div>
+
+        <div class="sidebar-section">
+          <div class="sidebar-heading" data-i18n="navChapters">Fejezetek (0–XI)</div>
+          <nav id="chapterNav"></nav>
+        </div>
+
+        <div class="sidebar-footer">
+          <label class="switch-row">
+            <input type="checkbox" id="beginnerHighlightToggle" checked />
+            <span class="switch-slider"></span>
+            <span data-i18n="beginnerMode">Piaci intuíció kiemelése</span>
+          </label>
+          <button id="resetProgressBtn" class="ghost-btn small" data-i18n="resetProgress">Haladás törlése</button>
+        </div>
+      </aside>
+
+      <main class="main-content" id="mainContent" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <script src="data/i18n.js"></script>
+  <script src="data/glossary_theorems.js"></script>
+  <script src="data/chapters_0_3.js"></script>
+  <script src="data/chapters_4_7.js"></script>
+  <script src="data/chapters_8_11.js"></script>
+  <script src="simulators/sims_part1.js"></script>
+  <script src="simulators/sims_part2.js"></script>
+  <script src="simulators/sims_part3.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
