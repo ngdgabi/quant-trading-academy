@@ -524,7 +524,13 @@
           secEl.appendChild(f);
         } else if (blk.type === "code") {
           const c = document.createElement("div"); c.className = "code-block";
-          c.innerHTML = `<div class="code-header"><span>${blk.title ? L(blk.title) : t("codeTitle")}</span><span>${blk.lang || "python"}</span></div><pre><code>${escHtml(blk.code)}</code></pre>`;
+          c.innerHTML = `<div class="code-header"><span>${blk.title ? L(blk.title) : t("codeTitle")}</span><div style="display:flex;align-items:center;gap:8px;"><span>${blk.lang || "python"}</span><button type="button" class="code-copy-btn">Copy</button></div></div><pre><code>${escHtml(blk.code)}</code></pre>`;
+          const cp = c.querySelector(".code-copy-btn");
+          cp.addEventListener("click", () => {
+            if (navigator.clipboard) navigator.clipboard.writeText(blk.code).catch(() => {});
+            cp.textContent = "Copied ✓";
+            setTimeout(() => { cp.textContent = "Copy"; }, 1400);
+          });
           secEl.appendChild(c);
         } else if (blk.type === "svg") {
           const box = document.createElement("div"); box.className = "svg-diagram-box";
@@ -667,6 +673,49 @@
       if (confirm(t("confirmReset"))) { state.completedChapters = []; state.masteredTheorems = []; state.quizAnswers = {}; saveState(); renderAll(); }
     });
     setupSearch(); renderAll();
+
+    // Refero + Figma UX enhancements: reading progress, Cmd+K / '/' search, Alt+Left/Right chapters, Back-to-Top
+    const progEl = document.createElement("div");
+    progEl.className = "read-progress";
+    document.body.prepend(progEl);
+
+    const sw = document.querySelector(".search-wrap");
+    if (sw && !sw.querySelector(".search-kbd")) {
+      const k = document.createElement("span");
+      k.className = "search-kbd";
+      k.textContent = "⌘K";
+      sw.appendChild(k);
+    }
+
+    const topBtn = document.createElement("button");
+    topBtn.className = "back-top-btn";
+    topBtn.type = "button";
+    topBtn.setAttribute("aria-label", "Back to top");
+    topBtn.textContent = "↑";
+    topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    document.body.appendChild(topBtn);
+
+    window.addEventListener("scroll", () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      progEl.style.width = h > 0 ? Math.min(100, (window.scrollY / h) * 100) + "%" : "0%";
+      topBtn.classList.toggle("show", window.scrollY > 360);
+    }, { passive: true });
+
+    document.addEventListener("keydown", (e) => {
+      const gs = document.getElementById("globalSearch");
+      const tag = (document.activeElement?.tagName || "").toLowerCase();
+      if (((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") || (e.key === "/" && tag !== "input" && tag !== "textarea")) {
+        if (gs) { e.preventDefault(); gs.focus(); gs.select(); }
+      } else if (e.key === "Escape") {
+        document.getElementById("searchResults")?.classList.add("hidden");
+        closeMobileSidebar();
+        if (document.activeElement === gs) gs.blur();
+      } else if (e.altKey && state.view === "chapter" && (e.key === "ArrowRight" || e.key === "ArrowLeft")) {
+        const idx = window.QT.chapters.findIndex((c) => c.id === state.chapterId);
+        const nxt = e.key === "ArrowRight" ? window.QT.chapters[idx + 1] : window.QT.chapters[idx - 1];
+        if (nxt) { e.preventDefault(); jumpToChapter(nxt.id); }
+      }
+    });
   }
 
   document.addEventListener("DOMContentLoaded", init);
